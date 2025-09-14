@@ -6,6 +6,8 @@ public class myData {
     
     Random rand = new Random(); 
     
+    String myname = "abdulrahman"; 
+    
     // بيانات الأسماء
     String[] firstNames = {"shatha", "zainab", "ayham", "abdulrahman", "ammar", "sana", "khaled"};
     String[] lastNames  = {"Mohammad", "mahmoud", "ali", "omar", "anas", "rami"};
